@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Campus Lost &amp; Found</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site" id="nav"></header>
+<main>
+<div class="panel form-card">
+  <h1>Create account</h1>
+  <div id="msg" hidden></div>
+  <form id="form" novalidate>
+    <div class="field"><label for="name">Full name</label><input id="name" required></div>
+    <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+    <div class="field"><label for="password">Password (min 6 characters)</label><input id="password" type="password" minlength="6" required></div>
+    <button class="btn" type="submit">Register</button>
+  </form>
+  <p>Already registered? <a href="login.html">Login</a></p>
+</div>
+</main>
+<footer>Sai University • Web Technology Project • Campus Lost &amp; Found Portal</footer>
+<script type="module" src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report Item | Campus Lost &amp; Found</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site" id="nav"></header>
+<main>
+<div class="panel form-card wide">
+  <h1>Report an item</h1>
+  <div id="msg" hidden></div>
+  <form id="form" novalidate>
+    <div class="row">
+      <div class="field"><label for="type">I have…</label>
+        <select id="type" required><option value="lost">Lost an item</option><option value="found">Found an item</option></select></div>
+      <div class="field"><label for="category">Category</label><select id="category" required></select></div>
+    </div>
+    <div class="field"><label for="title">Item name</label><input id="title" maxlength="80" required></div>
+    <div class="field"><label for="description">Description</label><textarea id="description" required></textarea></div>
+    <div class="row">
+      <div class="field"><label for="location">Location</label><input id="location" required></div>
+      <div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
+    </div>
+    <div class="field"><label for="image">Image (optional, max 2MB)</label><input id="image" type="file" accept="image/*"></div>
+    <button class="btn" type="submit">Submit report</button>
+  </form>
+</div>
+</main>
+<footer>Sai University • Web Technology Project • Campus Lost &amp; Found Portal</footer>
+<script type="module" src="js/report.js"></script>
+</body>
+</html>

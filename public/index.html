@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Campus Lost &amp; Found</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site" id="nav"></header>
+<main>
+<section class="hero">
+  <h1>Lost something? Found something?</h1>
+  <p>Search recently reported items on campus or report your own.</p>
+</section>
+<form class="panel filters" id="filters">
+  <div><label for="search">Keyword</label><input id="search" name="search" type="search" placeholder="e.g. backpack"></div>
+  <div><label for="category">Category</label><select id="category" name="category"><option value="">All</option></select></div>
+  <div><label for="location">Location</label><input id="location" name="location" placeholder="e.g. Library"></div>
+  <div><label for="type">Type</label>
+    <select id="type" name="type"><option value="">All</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+  <div><label for="sort">Sort by date</label>
+    <select id="sort" name="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+  <div class="actions"><button class="btn" type="submit">Search</button><button class="btn secondary" type="button" id="reset">Reset</button></div>
+</form>
+<p class="meta" id="count"></p>
+<section class="grid" id="grid"></section>
+</main>
+<footer>Sai University • Web Technology Project • Campus Lost &amp; Found Portal</footer>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>
