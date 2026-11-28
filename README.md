@@ -41,5 +41,6 @@ HTML5, CSS3, JavaScript ES6+ (modules, Fetch API) | Node.js, Express.js | MongoD
 | PUT | /api/claims/:id | Item owner/admin |
 | GET | /api/admin/stats, /api/admin/claims | Admin only |
 
-## AI Assistance Disclosure
-(describe how AI was used, as required by the project brief)
+## Deployment
+Deployed on Render with MongoDB Atlas. Live URL:https://campus-lost-and-found-lgil.onrender.com
+Note: free hosting has temporary disk storage, so uploaded images may disappear after a restart. Seed items have no images.
